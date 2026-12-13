@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#155eef">
+<meta name="description" content="RiLearn membantu pelajar mengatur tugas, jadwal, catatan, dan fokus belajar.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>RiLearn — Learn Better. Grow Further.</title>
+<style>
+:root{color-scheme:light;--bg:#f5f8ff;--surface:#fff;--surface2:#eef4ff;--text:#14213d;--muted:#66748f;--line:#e3eaf6;--blue:#155eef;--blue2:#397bff;--soft:#e8f0ff;--green:#12805c;--red:#d94848;--shadow:0 8px 28px rgba(28,65,130,.07)}
+[data-theme=dark]{color-scheme:dark;--bg:#0d1424;--surface:#151f33;--surface2:#1d2a43;--text:#edf3ff;--muted:#a5b2ca;--line:#2a3852;--blue:#6b9cff;--blue2:#8bb2ff;--soft:#20365d;--green:#50c49a;--red:#ff7777;--shadow:0 8px 28px rgba(0,0,0,.2)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{max-width:1080px;margin:auto;padding:0 18px 100px}.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:12px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:21px;letter-spacing:-.7px}.brand img{width:42px;height:42px}.brand span{color:var(--blue)}.top-actions{display:flex;gap:8px}.iconbtn,.btn{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:12px;padding:10px 13px}.iconbtn{width:42px;height:42px;padding:0;font-size:18px}.hero{background:linear-gradient(120deg,#155eef,#397bff);color:white;border-radius:24px;padding:24px;display:flex;justify-content:space-between;align-items:center;gap:18px;box-shadow:var(--shadow)}.hero h1{font-size:clamp(23px,5vw,32px);line-height:1.15;margin:0 0 8px;letter-spacing:-1px}.hero p{margin:0;color:#e3edff}.hero-mark{width:92px;height:92px;flex:none;opacity:.95}.section-head{display:flex;justify-content:space-between;align-items:center;margin:25px 0 12px;gap:12px}.section-head h2{font-size:18px;margin:0;letter-spacing:-.3px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat,.panel,.item{background:var(--surface);border:1px solid var(--line);border-radius:17px;padding:16px;box-shadow:var(--shadow)}.stat .num{font-size:26px;font-weight:800;letter-spacing:-1px}.stat .cap{font-size:12px;color:var(--muted)}.stat .emoji{font-size:19px;margin-bottom:5px}.layout{display:grid;grid-template-columns:1.25fr .75fr;gap:14px}.panel h3{margin:0 0 12px;font-size:15px}.nav{display:flex;gap:7px;overflow:auto;padding:13px 0 4px;scrollbar-width:none}.nav button{white-space:nowrap;border:1px solid var(--line);background:var(--surface);color:var(--muted);padding:9px 14px;border-radius:999px;font-size:13px}.nav button.active{background:var(--blue);color:white;border-color:var(--blue)}.page{display:none}.page.active{display:block}.field{display:grid;gap:5px;margin-bottom:11px}.field label{font-size:12px;color:var(--muted);font-weight:650}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:11px;padding:11px 12px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px var(--soft)}.primary{background:var(--blue);color:#fff;border:0;border-radius:11px;padding:11px 15px;font-weight:700}.small{font-size:12px;padding:7px 10px}.row{display:flex;align-items:center;gap:9px}.between{display:flex;align-items:center;justify-content:space-between;gap:10px}.list{display:grid;gap:9px}.entry{border:1px solid var(--line);border-radius:13px;padding:12px;display:flex;align-items:flex-start;gap:10px;background:var(--surface)}.entry-main{min-width:0;flex:1}.entry-title{font-weight:700;overflow-wrap:anywhere}.entry-sub{font-size:12px;color:var(--muted);margin-top:2px}.entry.done .entry-title{text-decoration:line-through;color:var(--muted)}.tag{font-size:11px;border-radius:99px;padding:3px 8px;background:var(--soft);color:var(--blue);white-space:nowrap}.danger{color:var(--red)}.empty{padding:22px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:13px}.check{width:20px;height:20px;accent-color:var(--blue);margin-top:2px}.timer{font-size:clamp(48px,13vw,76px);font-weight:850;letter-spacing:-3px;text-align:center;margin:12px 0;color:var(--blue)}.timer-ring{width:min(270px,75vw);margin:8px auto 18px;border:9px solid var(--soft);border-top-color:var(--blue);border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;align-items:center}.timer-mode{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:1px;text-transform:uppercase}.actions{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.progress{height:9px;background:var(--surface2);border-radius:99px;overflow:hidden}.progress span{display:block;height:100%;background:var(--blue);border-radius:99px}.note-text{white-space:pre-wrap;overflow-wrap:anywhere}.footer{text-align:center;color:var(--muted);font-size:11px;margin:30px 0}.hidden{display:none!important}.toast{position:fixed;bottom:86px;left:50%;transform:translateX(-50%);background:#172b50;color:white;padding:10px 15px;border-radius:12px;box-shadow:var(--shadow);z-index:10;font-size:13px;max-width:90%;text-align:center}.bottom-hint{font-size:12px;color:var(--muted);margin-top:10px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}.hero{padding:20px}.hero-mark{width:68px;height:68px}}
+@media(max-width:390px){.app{padding-left:13px;padding-right:13px}.stat{padding:12px}.brand{font-size:19px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+  <div class="brand"><img src="icon.svg" alt="Logo RiLearn"><span>Ri</span>Learn</div>
+  <div class="top-actions"><button class="iconbtn" id="themeBtn" aria-label="Ganti tema" title="Ganti tema">☾</button><button class="iconbtn" id="installBtn" aria-label="Pasang aplikasi" title="Pasang aplikasi" hidden>＋</button></div>
+</header>
+<section class="hero">
+  <div><h1>Belajar lebih terarah.<br>Melangkah lebih jauh.</h1><p id="greeting">Selamat datang di ruang belajarmu.</p></div>
+  <img class="hero-mark" src="icon.svg" alt="">
+</section>
+<nav class="nav" aria-label="Navigasi utama">
+  <button class="active" data-page="home">⌂ Beranda</button><button data-page="tasks">✓ Tugas</button><button data-page="schedule">▦ Jadwal</button><button data-page="notes">▤ Catatan</button><button data-page="focus">◷ Fokus</button><button data-page="stats">↗ Statistik</button><button data-page="settings">⚙ Pengaturan</button>
+</nav>
+<main>
+<section class="page active" id="page-home">
+  <div class="section-head"><h2>Ringkasan hari ini</h2><span class="muted" id="todayLabel"></span></div>
+  <div class="grid">
+    <div class="stat"><div class="emoji">📌</div><div class="num" id="homeOpen">0</div><div class="cap">Tugas belum selesai</div></div>
+    <div class="stat"><div class="emoji">✓</div><div class="num" id="homeDone">0</div><div class="cap">Tugas selesai</div></div>
+    <div class="stat"><div class="emoji">◷</div><div class="num" id="homeSessions">0</div><div class="cap">Sesi fokus</div></div>
+    <div class="stat"><div class="emoji">✎</div><div class="num" id="homeNotes">0</div><div class="cap">Catatan tersimpan</div></div>
+  </div>
+  <div class="layout">
+    <div class="panel" style="margin-top:14px"><div class="between"><h3>Tugas terdekat</h3><button class="btn small" data-goto="tasks">Lihat semua</button></div><div class="list" id="homeTasks"></div></div>
+    <div class="panel" style="margin-top:14px"><h3>Semangat belajar hari ini ✨</h3><p class="muted" style="margin:0 0 12px">Sedikit kemajuan setiap hari tetap berarti. Pilih satu tugas, lalu mulai.</p><div class="progress"><span id="homeProgress" style="width:0%"></span></div><p class="entry-sub" id="homeProgressText">Belum ada tugas selesai.</p></div>
+  </div>
+</section>
+<section class="page" id="page-tasks">
+  <div class="section-head"><h2>Daftar tugas</h2><span class="muted" id="taskCount">0 tugas</span></div>
+  <div class="panel">
+    <form id="taskForm">
+      <div class="field"><label for="taskTitle">Nama tugas</label><input id="taskTitle" maxlength="90" required placeholder="Contoh: Rangkuman Biologi Bab 2"></div>
+      <div class="grid" style="grid-template-columns:1fr 1fr">
+        <div class="field"><label for="taskSubject">Mata pelajaran</label><input id="taskSubject" maxlength="45" placeholder="Contoh: Biologi"></div>
+        <div class="field"><label for="taskDate">Deadline</label><input id="taskDate" type="date"></div>
+      </div>
+      <div class="field"><label for="taskPriority">Prioritas</label><select id="taskPriority"><option value="Normal">Normal</option><option value="Tinggi">Tinggi</option><option value="Rendah">Rendah</option></select></div>
+      <button class="primary" type="submit">＋ Tambahkan tugas</button>
+    </form>
+  </div>
+  <div class="section-head"><h2>Semua tugas</h2><select id="taskFilter" class="btn small" aria-label="Filter tugas"><option value="all">Semua</option><option value="open">Belum selesai</option><option value="done">Selesai</option></select></div>
+  <div class="list" id="taskList"></div>
+</section>
+<section class="page" id="page-schedule">
+  <div class="section-head"><h2>Jadwal belajar & sekolah</h2></div>
+  <div class="panel"><form id="scheduleForm">
+    <div class="field"><label for="scheduleDay">Hari</label><select id="scheduleDay"><option>Senin</option><option>Selasa</option><option>Rabu</option><option>Kamis</option><option>Jumat</option><option>Sabtu</option><option>Minggu</option></select></div>
+    <div class="grid" style="grid-template-columns:1fr 1fr"><div class="field"><label for="scheduleStart">Mulai</label><input id="scheduleStart" type="time" required></div><div class="field"><label for="scheduleEnd">Selesai</label><input id="scheduleEnd" type="time" required></div></div>
+    <div class="field"><label for="scheduleSubject">Pelajaran / kegiatan</label><input id="scheduleSubject" maxlength="70" required placeholder="Contoh: Matematika"></div>
+    <button class="primary" type="submit">＋ Tambahkan jadwal</button>
+  </form></div>
+  <div class="section-head"><h2>Jadwal mingguan</h2><select id="dayFilter" class="btn small"><option value="Semua">Semua hari</option><option>Senin</option><option>Selasa</option><option>Rabu</option><option>Kamis</option><option>Jumat</option><option>Sabtu</option><option>Minggu</option></select></div>
+  <div class="list" id="scheduleList"></div>
+</section>
+<section class="page" id="page-notes">
+  <div class="section-head"><h2>Catatan belajar</h2></div>
+  <div class="panel"><form id="noteForm">
+    <div class="field"><label for="noteTitle">Judul catatan</label><input id="noteTitle" maxlength="90" required placeholder="Contoh: Rumus Persamaan Kuadrat"></div>
+    <div class="field"><label for="noteSubject">Mata pelajaran</label><input id="noteSubject" maxlength="45" placeholder="Contoh: Matematika"></div>
+    <div class="field"><label for="noteBody">Isi catatan</label><textarea id="noteBody" rows="4" maxlength="5000" required placeholder="Tulis ringkasan atau hal penting di sini..."></textarea></div>
+    <button class="primary" type="submit">＋ Simpan catatan</button>
+  </form></div>
+  <div class="section-head"><h2>Catatan tersimpan</h2></div><div class="list" id="noteList"></div>
+</section>
+<section class="page" id="page-focus">
+  <div class="section-head"><h2>Focus Mode</h2><span class="tag">Pomodoro</span></div>
+  <div class="panel" style="text-align:center;padding:22px">
+    <div class="timer-ring"><div class="timer-mode" id="timerMode">Waktu fokus</div><div class="timer" id="timerDisplay">25:00</div><div class="entry-sub" id="timerHint">Fokus pada satu hal.</div></div>
+    <div class="actions"><button class="primary" id="timerStart">Mulai</button><button class="btn" id="timerReset">Ulangi</button><button class="btn" id="timerSwitch">Istirahat 5 mnt</button></div>
+    <p class="bottom-hint">Fokus 25 menit • Istirahat singkat 5 menit • Istirahat panjang 15 menit.</p>
+  </div>
+  <div class="panel" style="margin-top:13px"><div class="between"><span class="muted">Total sesi fokus selesai</span><strong id="focusTotal">0</strong></div><div class="between" style="margin-top:8px"><span class="muted">Perkiraan waktu fokus</span><strong id="focusMinutes">0 menit</strong></div></div>
+</section>
+<section class="page" id="page-stats">
+  <div class="section-head"><h2>Perkembangan belajarmu</h2></div>
+  <div class="grid">
+    <div class="stat"><div class="emoji">✓</div><div class="num" id="statDone">0</div><div class="cap">Tugas selesai</div></div>
+    <div class="stat"><div class="emoji">📌</div><div class="num" id="statOpen">0</div><div class="cap">Tugas aktif</div></div>
+    <div class="stat"><div class="emoji">◷</div><div class="num" id="statSessions">0</div><div class="cap">Sesi fokus</div></div>
+    <div class="stat"><div class="emoji">✎</div><div class="num" id="statNotes">0</div><div class="cap">Catatan</div></div>
+  </div>
+  <div class="panel" style="margin-top:14px"><h3>Penyelesaian tugas</h3><div class="progress"><span id="statBar" style="width:0%"></span></div><p class="entry-sub" id="statText">Tambahkan tugas untuk mulai melacak progres.</p></div>
+</section>
+<section class="page" id="page-settings">
+  <div class="section-head"><h2>Pengaturan</h2></div>
+  <div class="panel">
+    <h3>Tampilan</h3><div class="between"><div><strong>Tema aplikasi</strong><div class="entry-sub">Pilih tampilan yang nyaman.</div></div><button class="btn" id="themeSetting">Ganti tema</button></div>
+  </div>
+  <div class="panel" style="margin-top:12px">
+    <h3>Data & cadangan</h3><p class="muted" style="font-size:13px">Data RiLearn tersimpan di browser pada perangkat ini. Ekspor cadangan secara berkala agar data dapat dipindahkan atau dipulihkan.</p>
+    <div class="row" style="flex-wrap:wrap"><button class="primary" id="exportBtn">Ekspor data</button><label class="btn" for="importFile">Impor cadangan</label><input id="importFile" type="file" accept="application/json,.json" hidden></div>
+  </div>
+  <div class="panel" style="margin-top:12px">
+    <h3>Tentang RiLearn</h3><p style="margin:0"><strong>RiLearn v1.0</strong><br><span class="muted">Learn Better. Grow Further.</span></p><p class="entry-sub">Dibuat untuk membantu pelajar mengatur kegiatan belajar dengan lebih terarah.</p>
+  </div>
+  <div class="panel" style="margin-top:12px;border-color:var(--red)"><h3>Hapus data lokal</h3><p class="muted" style="font-size:13px">Tindakan ini menghapus tugas, jadwal, catatan, dan statistik dari browser ini.</p><button class="btn danger" id="clearBtn">Hapus semua data</button></div>
+</section>
+</main>
+<footer class="footer">RiLearn · Learn Better. Grow Further.</footer>
+</div>
+<div id="toast" class="toast hidden" role="status"></div>
+<script>
+(()=> {
+'use strict';
+const $=id=>document.getElementById(id);
+const DAYS=['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu'];
+const KEY='rilearn_data_v1', THEME='rilearn_theme_v1';
+const blank=()=>({tasks:[],schedule:[],notes:[],focusSessions:0,focusMinutes:0});
+let data=loadData(),timerSeconds=25*60,mode='focus',timerId=null,running=false,installPrompt=null;
+function loadData(){try{const x=JSON.parse(localStorage.getItem(KEY));return x&&typeof x==='object'?{...blank(),...x}:blank()}catch{return blank()}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(data));}catch{toast('Penyimpanan penuh. Ekspor data dan hapus data yang tidak diperlukan.')}render()}
+function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function toast(msg){const t=$('toast');t.textContent=msg;t.classList.remove('hidden');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.add('hidden'),2300)}
+function dateText(v){if(!v)return 'Tanpa deadline';const d=new Date(v+'T00:00:00');return d.toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'})}
+function renderTasks(){const filter=$('taskFilter').value;let arr=[...data.tasks].filter(t=>filter==='all'||(filter==='done'?t.done:!t.done));arr.sort((a,b)=>(a.done-b.done)||((a.date||'9999').localeCompare(b.date||'9999')));$('taskCount').textContent=data.tasks.length+' tugas';$('taskList').innerHTML=arr.length?arr.map(t=>`<div class="entry ${t.done?'done':''}"><input class="check" type="checkbox" data-task-check="${t.id}" ${t.done?'checked':''} aria-label="Tandai selesai"><div class="entry-main"><div class="entry-title">${esc(t.title)}</div><div class="entry-sub">${esc(t.subject||'Tanpa mata pelajaran')} · ${dateText(t.date)}</div></div><span class="tag">${esc(t.priority)}</span><button class="iconbtn danger" data-task-del="${t.id}" aria-label="Hapus tugas">×</button></div>`).join(''):'<div class="empty">Belum ada tugas di sini. Tambahkan tugas pertamamu!</div>'}
+function renderSchedule(){let day=$('dayFilter').value;let arr=[...data.schedule].filter(x=>day==='Semua'||x.day===day);arr.sort((a,b)=>DAYS.indexOf(a.day)-DAYS.indexOf(b.day)||a.start.localeCompare(b.start));$('scheduleList').innerHTML=arr.length?arr.map(x=>`<div class="entry"><div class="tag">${esc(x.day)}</div><div class="entry-main"><div class="entry-title">${esc(x.subject)}</div><div class="entry-sub">${esc(x.start)} – ${esc(x.end)}</div></div><button class="iconbtn danger" data-schedule-del="${x.id}" aria-label="Hapus jadwal">×</button></div>`).join(''):'<div class="empty">Belum ada jadwal. Tambahkan kegiatan sekolah atau belajarmu.</div>'}
+function renderNotes(){$('noteList').innerHTML=data.notes.length?[...data.notes].reverse().map(n=>`<article class="entry"><div class="entry-main"><div class="entry-title">${esc(n.title)}</div><div class="entry-sub">${esc(n.subject||'Umum')} · ${new Date(n.created).toLocaleDateString('id-ID')}</div><p class="note-text" style="margin:9px 0 0">${esc(n.body)}</p></div><button class="iconbtn danger" data-note-del="${n.id}" aria-label="Hapus catatan">×</button></article>`).join(''):'<div class="empty">Catatanmu akan muncul di sini setelah disimpan.</div>'}
+function render(){const done=data.tasks.filter(t=>t.done).length,open=data.tasks.length-done,percent=data.tasks.length?Math.round(done/data.tasks.length*100):0;$('homeOpen').textContent=open;$('homeDone').textContent=done;$('homeSessions').textContent=data.focusSessions;$('homeNotes').textContent=data.notes.length;$('homeProgress').style.width=percent+'%';$('homeProgressText').textContent=data.tasks.length?`${percent}% tugas telah diselesaikan.`:'Belum ada tugas selesai.';$('homeTasks').innerHTML=data.tasks.filter(t=>!t.done).sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999')).slice(0,4).map(t=>`<div class="entry"><div class="entry-main"><div class="entry-title">${esc(t.title)}</div><div class="entry-sub">${esc(t.subject||'Umum')} · ${dateText(t.date)}</div></div><span class="tag">${esc(t.priority)}</span></div>`).join('')||'<div class="empty">Tidak ada tugas aktif. Nikmati waktumu atau tambahkan tugas baru.</div>';$('focusTotal').textContent=data.focusSessions;$('focusMinutes').textContent=data.focusMinutes+' menit';$('statDone').textContent=done;$('statOpen').textContent=open;$('statSessions').textContent=data.focusSessions;$('statNotes').textContent=data.notes.length;$('statBar').style.width=percent+'%';$('statText').textContent=data.tasks.length?`${done} dari ${data.tasks.length} tugas selesai (${percent}%).`:'Tambahkan tugas untuk mulai melacak progres.';renderTasks();renderSchedule();renderNotes()}
+function showPage(name){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+name));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===name));window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.goto)));
+$('taskForm').addEventListener('submit',e=>{e.preventDefault();const title=$('taskTitle').value.trim();if(!title)return;data.tasks.push({id:uid(),title,subject:$('taskSubject').value.trim(),date:$('taskDate').value,priority:$('taskPriority').value,done:false});e.target.reset();save();toast('Tugas berhasil ditambahkan.')});
+$('scheduleForm').addEventListener('submit',e=>{e.preventDefault();const start=$('scheduleStart').value,end=$('scheduleEnd').value,subject=$('scheduleSubject').value.trim();if(!start||!end||!subject)return;if(end<=start){toast('Jam selesai harus setelah jam mulai.');return}data.schedule.push({id:uid(),day:$('scheduleDay').value,start,end,subject});e.target.reset();save();toast('Jadwal berhasil ditambahkan.')});
+$('noteForm').addEventListener('submit',e=>{e.preventDefault();const title=$('noteTitle').value.trim(),body=$('noteBody').value.trim();if(!title||!body)return;data.notes.push({id:uid(),title,subject:$('noteSubject').value.trim(),body,created:Date.now()});e.target.reset();save();toast('Catatan tersimpan.')});
+$('taskFilter').addEventListener('change',renderTasks);$('dayFilter').addEventListener('change',renderSchedule);
+document.addEventListener('click',e=>{const c=e.target.closest('[data-task-check]');if(c){const t=data.tasks.find(x=>x.id===c.dataset.taskCheck);if(t)t.done=c.checked;save();return}const td=e.target.closest('[data-task-del]');if(td){if(confirm('Hapus tugas ini?')){data.tasks=data.tasks.filter(x=>x.id!==td.dataset.taskDel);save()}return}const sd=e.target.closest('[data-schedule-del]');if(sd){if(confirm('Hapus jadwal ini?')){data.schedule=data.schedule.filter(x=>x.id!==sd.dataset.scheduleDel);save()}return}const nd=e.target.closest('[data-note-del]');if(nd){if(confirm('Hapus catatan ini?')){data.notes=data.notes.filter(x=>x.id!==nd.dataset.noteDel);save()}}});
+function setTheme(t){document.documentElement.dataset.theme=t;localStorage.setItem(THEME,t);$('themeBtn').textContent=t==='dark'?'☀':'☾'}
+function toggleTheme(){setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark')}
+setTheme(localStorage.getItem(THEME)||'light');$('themeBtn').addEventListener('click',toggleTheme);$('themeSetting').addEventListener('click',toggleTheme);
+function displayTimer(){const m=Math.floor(timerSeconds/60),s=timerSeconds%60;$('timerDisplay').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');$('timerMode').textContent=mode==='focus'?'Waktu fokus':'Waktu istirahat';$('timerHint').textContent=mode==='focus'?'Fokus pada satu hal.':'Istirahat sejenak, kamu sudah berusaha.';$('timerStart').textContent=running?'Jeda':'Mulai';$('timerSwitch').textContent=mode==='focus'?'Istirahat 5 mnt':'Kembali fokus'}
+function stopTimer(){if(timerId)clearInterval(timerId);timerId=null;running=false;displayTimer()}
+function startTimer(){if(running){stopTimer();return}running=true;displayTimer();timerId=setInterval(()=>{timerSeconds--;if(timerSeconds<=0){if(mode==='focus'){data.focusSessions++;data.focusMinutes+=25;save();toast('Sesi fokus selesai! Saatnya istirahat.')}mode=mode==='focus'?'break':'focus';timerSeconds=mode==='focus'?25*60:5*60;stopTimer()}else displayTimer()},1000)}
+function resetTimer(){stopTimer();timerSeconds=mode==='focus'?25*60:5*60;displayTimer()}
+$('timerStart').addEventListener('click',startTimer);$('timerReset').addEventListener('click',resetTimer);$('timerSwitch').addEventListener('click',()=>{stopTimer();mode=mode==='focus'?'break':'focus';timerSeconds=mode==='focus'?25*60:5*60;displayTimer()});displayTimer();
+$('exportBtn').addEventListener('click',()=>{const blob=new Blob([JSON.stringify({version:1,exportedAt:new Date().toISOString(),data},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='rilearn-backup.json';a.click();URL.revokeObjectURL(a.href);toast('Cadangan data dibuat.')});
+$('importFile').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const obj=JSON.parse(await f.text()),d=obj.data||obj;if(!Array.isArray(d.tasks)||!Array.isArray(d.schedule)||!Array.isArray(d.notes))throw Error();if(!confirm('Impor akan mengganti data RiLearn saat ini. Lanjutkan?'))return;data={...blank(),...d};save();toast('Data berhasil dipulihkan.')}catch{toast('File cadangan tidak valid.')}e.target.value=''});
+$('clearBtn').addEventListener('click',()=>{if(confirm('Yakin ingin menghapus seluruh data RiLearn di browser ini? Ekspor cadangan dahulu jika diperlukan.')){data=blank();save();toast('Data lokal telah dihapus.')}});
+$('todayLabel').textContent=new Date().toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long'});$('greeting').textContent='Selamat datang. Siap membuat kemajuan hari ini?';render();
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;$('installBtn').hidden=false});$('installBtn').addEventListener('click',async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$('installBtn').hidden=true});
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+})();
+</script>
+</body></html>
